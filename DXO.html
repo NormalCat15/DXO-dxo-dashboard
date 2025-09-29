@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DXO Programming</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #8e2de2, #c71585);
+      color: #fff;
+      text-align: center;
+    }
+    header { padding: 30px 20px; }
+    header img { width: 120px; margin-bottom: 15px; }
+    h1 { margin: 10px 0; font-size: 2.5rem; text-transform: uppercase; }
+    p { margin: 0; font-size: 1.1rem; }
+    .section {
+      padding: 40px 20px;
+      background: rgba(255,255,255,0.08);
+      margin: 20px;
+      border-radius: 14px;
+    }
+    .pricing { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
+    .card {
+      background: #fff; color:#222; border-radius:12px; padding:18px; width:300px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.18); transition:transform .25s;
+    }
+    .card:hover { transform:translateY(-6px); }
+    .card h2 { margin-top:0; color:#8e2de2; }
+    .price { font-size:22px; font-weight:800; margin:14px 0; color:#c71585; }
+    ul { text-align:left; padding-left:20px; }
+    .btn {
+      display:inline-block; padding:12px 26px; margin-top:12px; border-radius:30px;
+      background: linear-gradient(135deg,#8e2de2,#c71585); color:#fff; text-decoration:none;
+      font-weight:700;
+    }
+    .contact { margin-top:14px; color:#333; font-weight:600; }
+    footer { background:#0b0b0b; padding:12px; color:#ddd; margin-top:18px; font-size:0.95rem; }
+    @media(max-width:720px){
+      .pricing{flex-direction:column;align-items:center}
+      header img{width:100px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="DXO Logo">
+    <h1>Welcome to DXO</h1>
+    <p>Level up your coding with Scratch, Python & more!</p>
+    <a class="btn" href="https://www.facebook.com/profile.php?id=61581293588775" target="_blank">Start Now</a>
+  </header>
+
+  <section class="section">
+    <h2>Our Plans</h2>
+    <div class="pricing">
+      <div class="card">
+        <h2>Free Plan</h2>
+        <p style="color:#c71585; font-weight:700;">Coming Soon 🚀</p>
+        <p class="price">—</p>
+      </div>
+
+      <div class="card">
+        <h2>DXO PRO</h2>
+        <ul>
+          <li>Advanced Python & mBlock lessons</li>
+          <li>Exclusive projects & hands-on videos</li>
+          <li>Certificate after completion (PDF)</li>
+          <li>Priority support</li>
+          <li>Monthly new tutorials</li>
+        </ul>
+        <p class="price">EGP 599.9</p>
+
+        <!-- Contact / Pay button opens user's email client to send to your address -->
+        <a class="btn" href="mailto:dxo.service.team@gmail.com">For Pay or Contact</a>
+
+        <div class="contact" style="margin-top:12px;">
+          <p style="margin:6px 0;">Email: <a href="mailto:dxo.service.team@gmail.com" style="color:#8e2de2; text-decoration:none;">dxo.service.team@gmail.com</a></p>
+          <p style="margin:6px 0;">Call: <a href="tel:01065288187" style="color:#8e2de2; text-decoration:none;">01065288187</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 DXO. All Rights Reserved.
+  </footer>
+</body>
+</html>
